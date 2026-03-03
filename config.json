@@ -1,0 +1,85 @@
+{
+  "config_version": 2,
+  "output_path": "C:\\Users\\24377\\Documents\\Obsidian Vault\\obsidian_vault",
+  "output_folder": "文献简报",
+  "default_lookback_days": 7,
+  "max_results": 200,
+  "llm": {
+    "provider": "openrouter",
+    "api_key": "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",
+    "model": "google/gemini-2.0-flash-001",
+    "temperature": 0.1,
+    "enable_translation": true,
+    "enable_highlights": true
+  },
+  "sources": {
+    "pubmed": {
+      "enabled": true,
+      "api_key": "668b82467da39b4fd08057333904afad8208",
+      "core_journals": [
+        "Neuron",
+        "Nat Neurosci",
+        "Brain Stimul",
+        "Mol Psychiatry"
+      ],
+      "extended_journals": [
+        "J Neurosci",
+        "Biol Psychiatry",
+        "JAMA Psychiatry",
+        "Cereb Cortex",
+        "Neuroimage",
+        "Hum Brain Mapp",
+        "Clin Neurophysiol",
+        "Science",
+        "Nature",
+        "Cell",
+        "Proc Natl Acad Sci U S A",
+        "eLife",
+        "Curr Biol"
+      ],
+      "keywords": [
+        "neuromodulation",
+        "transcranial magnetic stimulation",
+        "transcranial direct current stimulation",
+        "deep brain stimulation",
+        "transcranial alternating current stimulation",
+        "temporal interference stimulation",
+        "temporal interference",
+        "transcranial focused ultrasound",
+        "vagus nerve stimulation",
+        "electroconvulsive therapy",
+        "theta burst stimulation",
+        "optogenetics",
+        "brain-computer interface",
+        "neural stimulation",
+        "cortical stimulation"
+      ],
+      "species_filter": [
+        "humans[MeSH]",
+        "mice[MeSH]",
+        "rats[MeSH]",
+        "haplorhini[MeSH]",
+        "\"human\"[Title/Abstract]",
+        "\"patient\"[Title/Abstract]",
+        "\"mouse\"[Title/Abstract]",
+        "\"mice\"[Title/Abstract]",
+        "\"rat\"[Title/Abstract]",
+        "\"rats\"[Title/Abstract]",
+        "\"monkey\"[Title/Abstract]",
+        "\"macaque\"[Title/Abstract]",
+        "\"primate\"[Title/Abstract]"
+      ]
+    },
+    "arxiv": {
+      "enabled": false,
+      "categories": [],
+      "keywords": []
+    }
+  },
+  "schedule": {
+    "delay_minutes": 20,
+    "show_popup": true,
+    "popup_timeout_sec": 30,
+    "manual_from_date": null
+  }
+}
